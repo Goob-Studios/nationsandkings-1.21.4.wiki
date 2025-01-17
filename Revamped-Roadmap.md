@@ -61,3 +61,13 @@ More events will be added later.
 [![Issue Link](https://img.shields.io/badge/Issue%20Link-gray?style=flat&link=https://github.com/Goob-Studios/nationsandkings-1.21.4/issues/9)](https://github.com/Goob-Studios/nationsandkings-1.21.4/issues/9)
 
 Basic Villagers should have some better animations, just so we have some nicer looking things to look at.
+
+### Convert GenericVillager to using Brains
+![Alpha Release](https://img.shields.io/badge/Alpha%20Release-f0ff00?style=flat)
+![Requires Future Iterations](https://img.shields.io/badge/Requires%20Future%20Iterations-00ffff?style=flat)
+
+[![Issue Link](https://img.shields.io/badge/Issue%20Link-gray?style=flat&link=https://github.com/Goob-Studios/nationsandkings-1.21.4/issues/26)](https://github.com/Goob-Studios/nationsandkings-1.21.4/issues/26)
+
+The Minecraft Brain system for AI is a lot better for complex entities like the Generic Villager (and the other classes that extend it) will be. 
+
+We should convert the generic villager to this system.
