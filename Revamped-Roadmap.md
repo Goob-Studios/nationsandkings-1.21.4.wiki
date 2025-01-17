@@ -178,6 +178,13 @@ Villages should go to war. If their reputation is low enough, they should fight 
 
 ![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
 
+### Player Owned Villages
+
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+
+
+If players have a high enough reputation with a village, or maybe through some other means, they can start their own village. They'd have direct control over these villages.
+
 
 Soldiers of a village or nation should patrol their territory. If they have a low reputation with the player, they should attack (similar to pillager patrols).
 
@@ -188,6 +195,9 @@ These are for features that will be completed after release.
 ## Features
 
 ### Custom Weapons
+
+![Releases](https://img.shields.io/badge/Releases-8900c1?style=flat)
+
 This may be broken out into it's own mod, but having more weapon types would help with the wars feeling more fleshed out.
 
 
