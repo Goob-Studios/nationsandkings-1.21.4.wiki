@@ -71,3 +71,124 @@ Basic Villagers should have some better animations, just so we have some nicer l
 The Minecraft Brain system for AI is a lot better for complex entities like the Generic Villager (and the other classes that extend it) will be. 
 
 We should convert the generic villager to this system.
+
+# Beta Releases
+
+These are items we want to complete before the end of the Beta stage, and start releasing the mod to the public.
+
+## Features
+
+### Revamped generation for Villages
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+![Requires Future Iterations](https://img.shields.io/badge/Requires%20Future%20Iterations-00ffff?style=flat)
+
+Villages need better generation and buildings, so we should revamp the way villages spawn.
+
+### Villager Variants
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+![Requires Future Iterations](https://img.shields.io/badge/Requires%20Future%20Iterations-00ffff?style=flat)
+![Cosmetic](https://img.shields.io/badge/Cosmetic-04a432?style=flat)
+
+
+Just doing the basic villagers feels like a missed opportunity. Having multiple species who are villagers would be cool, and making them and their trades biome specific could encourage exploration. The currently planned variants are:
+
+* Villagers (Plains & Forests, Snowy Biomes)
+* Pillagers (Dark Oak Forests & Snowy Taigas, Forests, Mountains)
+* Cat People (Jungles, Savannahs)
+* Slime People (Swamps)
+* Llama People (Deserts, Savannahs, Mountains)
+* Sheeple (Nomadic)
+* Skulk (All Biomes, Underground)
+* Piglins (Nether)
+* Endermen (The End)
+
+
+They should have some different behaviors to differentiate them, so they don't just feel like reskins.
+
+### Villagers actually do their jobs
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+![Requires Future Iterations](https://img.shields.io/badge/Requires%20Future%20Iterations-00ffff?style=flat)
+
+Villagers should do their jobs, and that should effect their trades. Villagers should only traded what they have stored from their work. 
+
+### Villages grow and change
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+![Cosmetic](https://img.shields.io/badge/Cosmetic-04a432?style=flat)
+
+
+
+Villages should grow and chance. New villagers should be born, new houses and workplaces should be built. Villages should grow and build walls. Buildings should be upgraded. New materials should be found.
+
+### More villager jobs
+
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+
+
+There should be more villager jobs. 
+* Miners
+* Hunters
+* Animal Husbandry
+* Doctor
+* Soldier (each with their own variants)
+* Traders
+* Innkeepers
+* Cooks
+* Enchanters
+* Blacksmith
+* Stable master
+* Alchemist
+
+Maybe even these jobs would depend on the species of the villagers.
+
+
+### Villager Traits, Names, and Looks
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+![Cosmetic](https://img.shields.io/badge/Cosmetic-04a432?style=flat)
+
+
+
+Every villager should feel a little unique. Having traits that make them better at other jobs, randomly generated names, and multiple variants on look (randomly generated hairstyles, clothes for their job, and more).
+
+### Roads, and breathing life into them
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+
+Villages should have roads between them, especially villages that are big enough. Guards should patrol the roads near a village's territory. Traders should walk the road to deliver items between villages. If multiple roads meet, there should be a small inn. Some roads should be paved.
+
+### Nations/Factions
+
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+
+
+Villages should group up into nations, especially if they're the same race. These nations defend their roads and territory from other nations and villages.
+
+### Faction Reputation
+
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+
+Players and different nations and villages should have a reputation with each other. If a reputation is low enough, they may even go to war.
+
+### Wars
+
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+
+
+Villages should go to war. If their reputation is low enough, they should fight each other - especially if they're nearby. Villages can fight, but if they're part of a nation they should have all out war. Destroying villages, killing villagers, and maybe even collapsing the nation that they're fighting with.
+
+### Wandering Patrols
+
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+
+
+Soldiers of a village or nation should patrol their territory. If they have a low reputation with the player, they should attack (similar to pillager patrols).
+
+# Release Features
+
+These are for features that will be completed after release.
+
+## Features
+
+### Custom Weapons
+This may be broken out into it's own mod, but having more weapon types would help with the wars feeling more fleshed out.
+
+
+
