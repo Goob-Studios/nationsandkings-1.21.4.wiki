@@ -78,6 +78,12 @@ These are items we want to complete before the end of the Beta stage, and start 
 
 ## Features
 
+### Villager Moods
+![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
+![Requires Future Iterations](https://img.shields.io/badge/Requires%20Future%20Iterations-00ffff?style=flat)
+
+Villager shouldn't be able to be locked in a box just for trading halls. Villagers should have to do things for their moods. Relaxing, eating, working, sleeping. Maybe even Rimworld style mood breaks could be used. 
+
 ### Revamped generation for Villages
 ![Beta Releases](https://img.shields.io/badge/Beta%20Releases-0000ff?style=flat)
 ![Requires Future Iterations](https://img.shields.io/badge/Requires%20Future%20Iterations-00ffff?style=flat)
